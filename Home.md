@@ -28,7 +28,7 @@ Conforme al modelo de rotación colaborativa entre problemas:
 ## 📄 Paso 2: Memoria Técnica de Casos de Prueba (Ejercicio Teórico)
 
 * **Documento PDF oficial de entrega:** [`ISO2-2026-GrupoC2.05-Testing-P3.pdf`](https://github.com/oscaracena-alu/ISO2-2026-GrupoC2.05-Testing-P3/blob/main/documents/ISO2-2026-GrupoC2.05-Testing-P3.pdf)
-* **Fuentes LaTeX:** Disponibles en la carpeta [`documents/`](https://github.com/oscaracena-alu/ISO2-2026-GrupoC2.05-Testing-P3/tree/main/documents).
+* **Fuentes LaTeX:** Disponibles en la carpeta [`documents/`](https://github.com/oscaracena-alu/ISO2-2026-GrupoC2.05-Testing-P3/tree/develop/documents).
 * **Resumen de técnicas aplicadas:**
   * Particiones de equivalencia y análisis de valores límite (AVL).
   * Conjetura de errores (CE).

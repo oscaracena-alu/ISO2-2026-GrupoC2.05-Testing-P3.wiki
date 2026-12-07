@@ -19,7 +19,7 @@ Conforme al modelo de rotación colaborativa entre problemas:
 | :--- | :--- | :--- | :--- |
 | **Paso 1** | ✅ Implementación del programa en Maven (lógica de dominio y CLI) | Rama `develop` | **Sub-equipo 3:** Pedro Molero Arenas, Rubén León Castellanos y Javier Prieto Jaime |
 | **Paso 2** | ✅ Diseño formal de casos de prueba teóricos | `documents/ISO2-2026-GrupoC2.05-Testing-P3.pdf` | **Sub-equipo 1:** Óscar Aceña Herrera y Rodrigo Juanes Díaz-Carralero |
-| **Paso 3** | ⏳ Implementación de tests unitarios (JUnit) y cobertura | Rama `hotfix` | **Sub-equipo 2:** Gabriel Martín García-Aranda y Miguel Ángel León Mata |
+| **Paso 3** | ✅ Implementación de tests unitarios (JUnit) y cobertura | Rama `hotfix` | **Sub-equipo 2:** Gabriel Martín García-Aranda y Miguel Ángel León Mata |
 
 > **Leyenda de estado:** ✅ Completado | 🟡 En progreso | ⏳ Pendiente
 
@@ -45,15 +45,16 @@ Conforme al modelo de rotación colaborativa entre problemas:
 * **Umbral exigido:** Cobertura $\ge 80\%$ en métodos críticos de negocio.
 
 ### Resumen de Ejecución de Pruebas (Surefire)
-* **Total de pruebas ejecutadas:** *[Pendiente]*
-* **Pruebas superadas:** *[Pendiente]*
-* **Fallos / Errores:** 0
+* **Total de pruebas ejecutadas:** 357 (`RecomendadorRiegoTest`)
+* **Pruebas superadas:** 357
+* **Fallos / Errores / Omitidas:** 0
 
 ### Resultados de Cobertura de Código (JaCoCo)
 
 | Paquete / Clase | % Instrucciones | % Ramas | % Líneas | % Métodos | Estado |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| *[Paquetes / Clases bajo prueba]* | *—* | *—* | *—* | *—* | ⏳ Pendiente de ejecución |
-| **Total Proyecto** | **—** | **—** | **—** | **—** | ⏳ Pendiente de ejecución |
-
-> *(Una vez finalizado el Paso 3, se adjuntará aquí captura o tabla definitiva del reporte generado en `target/site/jacoco/index.html`).*
+| `domain` (`RecomendadorRiego`, `PrevisionLluvia`, `Riego`) | 100% (188/188) | 100% (50/50) | 100% (36/36) | 100% (5/5) | ✅ |
+| `exceptions` (`DatosEntradaInvalidoException`) | 100% (4/4) | — (0/0) | 100% (2/2) | 100% (1/1) | ✅ |
+| `ui` (`Main`, CLI fuera de alcance unitario) | 0% (0/104) | 0% (0/2) | 0% (0/25) | 0% (0/2) | — |
+| **Total Lógica de Negocio (`domain` + `exceptions`)** | **100% (192/192)** | **100% (50/50)** | **100% (38/38)** | **100% (6/6)** | ✅ |
+| **Total Proyecto (incluyendo `ui`)** | **64,9% (192/296)** | **96,2% (50/52)** | **60,3% (38/63)** | **75,0% (6/8)** | ✅ ($\ge 80\%$ en lógica de negocio) |

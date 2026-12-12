@@ -58,3 +58,14 @@ Conforme al modelo de rotación colaborativa entre problemas:
 | `ui` (`Main`, CLI fuera de alcance unitario) | 0% (0/104) | 0% (0/2) | 0% (0/25) | 0% (0/2) | — |
 | **Total Lógica de Negocio (`domain` + `exceptions`)** | **100% (192/192)** | **100% (50/50)** | **100% (38/38)** | **100% (6/6)** | ✅ |
 | **Total Proyecto (incluyendo `ui`)** | **64,9% (192/296)** | **96,2% (50/52)** | **60,3% (38/63)** | **75,0% (6/8)** | ✅ ($\ge 80\%$ en lógica de negocio) |
+
+---
+
+## 🤖 Uso de Inteligencia Artificial
+
+* **Herramientas y modelos:** **Antigravity (Gemini 4 Hydrogen)** (Sub-equipo 1), **Claude** y **ChatGPT** (Sub-equipos 2 y 3). Servicios en la nube, sin cuantización local.
+* **Forma de trabajo (*Man-in-the-Loop*):** Validación previa antes de generar código o documentación, contraste con la implementación real, generación asistida y validación final de los 357 tests y cobertura.
+* **Aplicación por fase:**
+  * **Paso 1 (Implementación Maven):** Asistencia en lógica de recomendación de riego, excepciones y CLI (Claude / ChatGPT).
+  * **Paso 2 (Diseño teórico y LaTeX):** Asistencia en análisis de decisiones, MC/DC, modelo PICT y redacción en LaTeX (Antigravity / Gemini 4 Hydrogen).
+  * **Paso 3 (JUnit y JaCoCo):** Apoyo en automatización de los 357 tests JUnit 5 y verificación de cobertura JaCoCo al 100 % en lógica de negocio (Claude / ChatGPT).
